@@ -5,13 +5,10 @@ on:
     branches: [ master, main ]
     paths:
       - 'gen_rv64asm/**/*.py'
-      - 'setup.py'
   pull_request:
     branches: [ master, main ]
     paths:
       - 'gen_rv64asm/**/*.py'
-      - 'setup.py'
-
 permissions:
   contents: read
 
