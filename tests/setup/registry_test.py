@@ -72,4 +72,4 @@ class TestGenRV64ASMBundleRegistry(unittest.TestCase):
             GenRV64ASMBundleRegistry.create_bundle(None)
 
     def test_get_version(self) -> None:
-        self.assertEqual(GenRV64ASMBundleRegistry.get_version(), '2.0.0')
+        self.assertEqual(GenRV64ASMBundleRegistry.get_version(), '2.0.1')

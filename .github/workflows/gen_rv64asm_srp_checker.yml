@@ -8,13 +8,10 @@ on:
     branches: [ master, main ]
     paths:
       - 'gen_rv64asm/**/*.py'
-      - 'setup.py'
   pull_request:
     branches: [ master, main ]
     paths:
       - 'gen_rv64asm/**/*.py'
-      - 'setup.py'
-
 jobs:
   srp_gate:
     runs-on: ubuntu-latest
